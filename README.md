@@ -28,7 +28,7 @@
 <br>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/activity-0-dark.svg"><img src="./assets/v1/activity-0-light.svg" width="100%" align="top" alt="GitHub: 4,242 total contributions, current streak 1 days, longest streak 15 days; 1,562 commits, 81 pull requests, 34 issues, 27 public repos, 10 contributed to, 400 active days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/activity-0-dark.svg"><img src="./assets/v1/activity-0-light.svg" width="100%" align="top" alt="GitHub: 4,255 total contributions, current streak 2 days, longest streak 15 days; 1,565 commits, 84 pull requests, 34 issues, 27 public repos, 10 contributed to, 401 active days."></picture>
 </p>
 
 <br>
