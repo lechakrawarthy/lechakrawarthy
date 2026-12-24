@@ -11,14 +11,14 @@
 <br>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/numbers-0-dark.svg"><img src="./assets/v1/numbers-0-light.svg" width="100%" align="top" alt="2,700+ npm installs (vazr), 1,600+ live participants (Issue Desk), 2,500+ students at Epoch 3.0 (GitHub Community), 28 core team led (GitHub Community), Top 35 Smart India Hackathon (2025), Top 50 Smart India Hackathon (2026), Top 1K of 4,000+ teams (Cognizant Technoverse ’26), 0.97 macro ROC-AUC (DDoS-LSTM)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/numbers-0-dark.svg"><img src="./assets/v1/numbers-0-light.svg" width="100%" align="top" alt="2,800+ npm installs (vazr), 1,600+ live participants (Issue Desk), 2,500+ students at Epoch 3.0 (GitHub Community), 28 core team led (GitHub Community), Top 35 Smart India Hackathon (2025), Top 50 Smart India Hackathon (2026), Top 1K of 4,000+ teams (Cognizant Technoverse ’26), 0.97 macro ROC-AUC (DDoS-LSTM)"></picture>
 </p>
 
 <br>
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-0-dark.svg"><img src="./assets/v1/body-0-light.svg" width="100%" align="top" alt="Selected work, tech stack and beyond code."></picture><br>
-<a href="https://github.com/lechakrawarthy/vazr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-1-0-dark.svg"><img src="./assets/v1/body-1-0-light.svg" width="52%" align="top" alt="vazr, Developer Tool: npm CLI for disk cleanup. 2,700+ installs."></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-1-1-dark.svg"><img src="./assets/v1/body-1-1-light.svg" width="48%" align="top" alt=""></picture><br>
+<a href="https://github.com/lechakrawarthy/vazr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-1-0-dark.svg"><img src="./assets/v1/body-1-0-light.svg" width="52%" align="top" alt="vazr, Developer Tool: npm CLI for disk cleanup. 2,800+ installs."></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-1-1-dark.svg"><img src="./assets/v1/body-1-1-light.svg" width="48%" align="top" alt=""></picture><br>
 <a href="https://twinance.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-2-0-dark.svg"><img src="./assets/v1/body-2-0-light.svg" width="52%" align="top" alt="Twinance, FinTech: Personal finance with an AI co-pilot."></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-2-1-dark.svg"><img src="./assets/v1/body-2-1-light.svg" width="48%" align="top" alt=""></picture><br>
 <a href="https://admesh.co"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-3-0-dark.svg"><img src="./assets/v1/body-3-0-light.svg" width="52%" align="top" alt="AdMesh / AdPlex, AI × Ads: AI-native ad decision engine."></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-3-1-dark.svg"><img src="./assets/v1/body-3-1-light.svg" width="48%" align="top" alt=""></picture><br>
 <a href="https://sihsupport.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-4-0-dark.svg"><img src="./assets/v1/body-4-0-light.svg" width="52%" align="top" alt="Issue Desk, Event Platform: Live hackathon desk. 278 teams, 1,600+ people."></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/body-4-1-dark.svg"><img src="./assets/v1/body-4-1-light.svg" width="48%" align="top" alt=""></picture><br>
@@ -28,7 +28,7 @@
 <br>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/activity-0-dark.svg"><img src="./assets/v1/activity-0-light.svg" width="100%" align="top" alt="GitHub: 4,278 total contributions, current streak 0 days, longest streak 15 days; 1,578 commits, 88 pull requests, 34 issues, 28 public repos, 9 contributed to, 403 active days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v1/activity-0-dark.svg"><img src="./assets/v1/activity-0-light.svg" width="100%" align="top" alt="GitHub: 4,280 total contributions, current streak 1 days, longest streak 15 days; 1,578 commits, 88 pull requests, 34 issues, 28 public repos, 9 contributed to, 404 active days."></picture>
 </p>
 
 <br>
